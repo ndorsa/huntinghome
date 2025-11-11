@@ -13,7 +13,7 @@ header {
   display: flex;
   justify-content: space-between; /* pushes nav to right */
   align-items: center;
-  background-color: #0077cc;
+  background-color: #6bf1f1;
   color: white;
   padding: 15px 30px;
 }
@@ -75,8 +75,8 @@ header .nav-right ul li a:hover {
 }
 
 .hero input:focus {
-  border-color: #0077cc;
-  box-shadow: 0 0 5px rgba(0, 119, 204, 0.3);
+  border-color: #3fc7e9;
+  box-shadow: 0 0 5px rgba(81, 234, 245, 0.3);
 }
 
 /* ===================== Property Grid ===================== */
@@ -132,7 +132,7 @@ header .nav-right ul li a:hover {
 
 /* ===================== Footer ===================== */
 footer {
-  background: #0077cc;
+  background: #eb37c4;
   color: white;
   text-align: center;
   padding: 15px 0;
@@ -167,7 +167,7 @@ footer {
 .auth-container button {
   padding: 12px 20px;
   margin-top: 10px;
-  background: #0077cc;
+  background: #f063e9;
   color: white;
   border: none;
   border-radius: 8px;
@@ -177,7 +177,7 @@ footer {
 }
 
 .auth-container button:hover {
-  background: #005fa3;
+  background: #2074f1;
 }
 
 .auth-container p {
@@ -241,7 +241,7 @@ footer {
 .back a {
   text-decoration: none;
   color: white;
-  background: #0077cc;
+  background: #47e1fc;
   padding: 10px 20px;
   border-radius: 8px;
   transition: 0.3s;
@@ -313,7 +313,7 @@ footer {
   margin-top: 0;
   margin-bottom: 15px;
   font-size: 1.8em;
-  color: #0077cc;
+  color: #f776d6;
 }
 
 .property-details p {
@@ -329,15 +329,15 @@ footer {
 
 .back a {
   text-decoration: none;
-  color: white;
-  background: #0077cc;
+  color: rgb(246, 248, 250);
+  background: #eb0ccd;
   padding: 12px 25px;
   border-radius: 8px;
   transition: 0.3s;
 }
 
 .back a:hover {
-  background: #005fa3;
+  background: #65b4ec;
 }
 
 /* Responsive Slider */
@@ -361,7 +361,7 @@ footer {
 
 .page-content h1 {
   margin-bottom: 20px;
-  color: #0077cc;
+  color: #894afd;
 }
 
 .page-content ul {
