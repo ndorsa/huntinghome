@@ -1,4 +1,4 @@
-/* ===================== General Styles ===================== */
+
 body {
   margin: 0;
   font-family: 'Poppins', sans-serif;
@@ -6,14 +6,11 @@ body {
   color: #333;
 }
 
-/* ===================== Header ===================== */
-/* ===================== Header ===================== */
-/* ===================== Header ===================== */
 header {
   display: flex;
   justify-content: space-between; /* pushes nav to right */
   align-items: center;
-  background-color: #6bf1f1;
+  background-color: #0407e3;
   color: white;
   padding: 15px 30px;
 }
@@ -41,11 +38,9 @@ header .nav-right ul li a {
 }
 
 header .nav-right ul li a:hover {
-  color: #ffeb3b;
+  color: #ed3b0a;
 }
 
-
-/* ===================== Hero Section ===================== */
 .hero {
   text-align: center;
   padding: 50px 20px;
@@ -55,7 +50,7 @@ header .nav-right ul li a:hover {
 .hero h1 {
   margin: 0;
   font-size: 2.2em;
-  color: #222;
+  color: #f8f3f3;
 }
 
 .hero p {
@@ -75,7 +70,7 @@ header .nav-right ul li a:hover {
 }
 
 .hero input:focus {
-  border-color: #3fc7e9;
+  border-color: #1408fe;
   box-shadow: 0 0 5px rgba(81, 234, 245, 0.3);
 }
 
@@ -103,14 +98,14 @@ header .nav-right ul li a:hover {
   background: white;
   border-radius: 15px;
   overflow: hidden;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 10px rgba(248, 246, 246, 0.1);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   cursor: pointer;
 }
 
 .card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+  box-shadow: 0 6px 14px rgba(247, 245, 245, 0.15);
 }
 
 .card img {
@@ -122,7 +117,7 @@ header .nav-right ul li a:hover {
 .card h3 {
   margin: 15px 0 5px;
   font-size: 1.1em;
-  color: #222;
+  color: #f9f5f5;
 }
 
 .card p {
@@ -132,7 +127,7 @@ header .nav-right ul li a:hover {
 
 /* ===================== Footer ===================== */
 footer {
-  background: #eb37c4;
+  background: #44424a;
   color: white;
   text-align: center;
   padding: 15px 0;
@@ -147,7 +142,7 @@ footer {
   padding: 30px;
   background: #ffffff;
   border-radius: 15px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 10px rgba(247, 245, 245, 0.1);
   text-align: center;
 }
 
@@ -167,7 +162,7 @@ footer {
 .auth-container button {
   padding: 12px 20px;
   margin-top: 10px;
-  background: #f063e9;
+  background: #0611eb;
   color: white;
   border: none;
   border-radius: 8px;
@@ -177,7 +172,7 @@ footer {
 }
 
 .auth-container button:hover {
-  background: #2074f1;
+  background: #2d08e2;
 }
 
 .auth-container p {
@@ -248,7 +243,7 @@ footer {
 }
 
 .back a:hover {
-  background: #005fa3;
+  background: #e1041a;
 }
 
 @media (max-width: 600px) {
@@ -313,7 +308,7 @@ footer {
   margin-top: 0;
   margin-bottom: 15px;
   font-size: 1.8em;
-  color: #f776d6;
+  color: #5506f2;
 }
 
 .property-details p {
@@ -330,14 +325,14 @@ footer {
 .back a {
   text-decoration: none;
   color: rgb(246, 248, 250);
-  background: #eb0ccd;
+  background: #4b0ceb;
   padding: 12px 25px;
   border-radius: 8px;
   transition: 0.3s;
 }
 
 .back a:hover {
-  background: #65b4ec;
+  background: #8305f8;
 }
 
 /* Responsive Slider */
@@ -353,7 +348,7 @@ footer {
   max-width: 800px;
   margin: 40px auto;
   padding: 25px 20px;
-  background: white;
+  background: rgb(123, 154, 234);
   border-radius: 12px;
   box-shadow: 0 4px 10px rgba(0,0,0,0.1);
   line-height: 1.6;
